@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="An open, searchable knowledge commons connecting biological strategies with human innovation.">
+  <meta name="theme-color" content="#10251e">
+  <title>Biomimicry Knowledge Commons</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="Biomimicry Knowledge Commons home">
+      <span class="brand-mark" aria-hidden="true">✳</span>
+      <span><strong>Biomimicry</strong><small>KNOWLEDGE COMMONS</small></span>
+    </a>
+    <nav aria-label="Main navigation">
+      <a href="#explore">Explore</a>
+      <a href="#about">About</a>
+      <a href="https://github.com/vinaynaidu34-coder/biomimicry-knowledge-commons" target="_blank" rel="noreferrer">Contribute ↗</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-inner">
+        <p class="eyebrow">LEARNING FROM 3.8 BILLION YEARS OF R&D</p>
+        <h1>Nature has already<br><em>solved</em> many problems.</h1>
+        <p class="hero-copy">A public knowledge commons connecting nature’s strategies to better ways of designing, building, healing, and living.</p>
+        <a class="hero-link" href="#explore">Explore the knowledge base <span>↓</span></a>
+      </div>
+      <div class="hero-orbit" aria-hidden="true"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="orbit-core">BIO<br>INSPIRED</div></div>
+    </section>
+
+    <section class="explore section-wrap" id="explore">
+      <div class="section-heading">
+        <div><p class="eyebrow">THE KNOWLEDGE LIBRARY</p><h2>Explore nature’s strategies</h2></div>
+        <p id="result-count" class="result-count" aria-live="polite"></p>
+      </div>
+      <label class="search-box">
+        <span aria-hidden="true">⌕</span>
+        <input id="search" type="search" placeholder="Search organisms, strategies, applications…" autocomplete="off">
+        <kbd>/</kbd>
+      </label>
+      <div class="filters">
+        <label class="filter-label" for="category">DOMAIN</label>
+        <select id="category"><option value="all">All domains</option></select>
+        <label class="filter-label" for="sort">SORT</label>
+        <select id="sort"><option value="az">A–Z</option><option value="za">Z–A</option></select>
+      </div>
+      <div id="cards" class="card-grid" aria-live="polite"></div>
+      <div id="empty" class="empty-state" hidden><strong>No matching strategies yet.</strong><p>Try a broader search or choose another domain.</p></div>
+    </section>
+
+    <section class="about-band" id="about">
+      <div class="about-inner">
+        <p class="eyebrow">A COMMONS, NOT A CATALOG</p>
+        <h2>Understand the strategy.<br><em>Transfer the principle.</em></h2>
+        <p>Biomimicry is more than copying nature’s shapes. It is learning from the functions, processes, and systems that help living organisms thrive within the limits of their environments.</p>
+        <a href="https://github.com/vinaynaidu34-coder/biomimicry-knowledge-commons" target="_blank" rel="noreferrer">Help build this open resource ↗</a>
+      </div>
+    </section>
+  </main>
+
+  <footer><span>BIOMIMICRY KNOWLEDGE COMMONS</span><span>Open knowledge · Built in public · <span id="year"></span></span></footer>
+  <dialog id="detail-dialog" aria-labelledby="detail-title">
+    <button class="dialog-close" id="close-dialog" aria-label="Close details">×</button>
+    <p class="eyebrow" id="detail-domain"></p>
+    <h2 id="detail-title"></h2>
+    <p class="organism" id="detail-organism"></p>
+    <div class="detail-block"><h3>Nature’s strategy</h3><p id="detail-strategy"></p></div>
+    <div class="detail-block"><h3>Human application</h3><p id="detail-application"></p></div>
+    <div class="detail-block"><h3>Why it matters</h3><p id="detail-impact"></p></div>
+    <div class="detail-block"><h3>Further reading</h3><ul id="detail-sources"></ul></div>
+    <p class="record-meta" id="detail-meta"></p>
+  </dialog>
+  <script src="app.js" defer></script>
+</body>
+</html>
