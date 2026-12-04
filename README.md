@@ -25,12 +25,21 @@ styles.css
 app.js
 data/
   entries.json
+  researchers.json
+  applications.json
+  RECOVERY_NOTES.md
 .github/
   workflows/
     deploy.yml
 ```
 
 ## Knowledge record schema
+
+The archive now separates three linked data collections:
+- `data/entries.json`: organism and biological-strategy records
+- `data/researchers.json`: researcher profiles and related application IDs
+- `data/applications.json`: human applications, design prompts, status, limitations, and researcher links
+- `data/RECOVERY_NOTES.md`: provenance, recovery scope, and unresolved gaps
 
 Each record in `data/entries.json` uses:
 - `id`: stable unique identifier
