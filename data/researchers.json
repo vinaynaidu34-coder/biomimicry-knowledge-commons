@@ -1,0 +1,216 @@
+[
+  {
+    "id": "RES-0001",
+    "name": "Janine Benyus",
+    "role": "Biomimicry author, educator; co-founder of the Biomimicry Institute",
+    "expertise": [
+      "biomimicry methodology",
+      "biologically inspired design",
+      "ecological design principles"
+    ],
+    "profile": "Helped bring the modern concept of biomimicry to a broad audience. The recovered project material presents her central contribution as treating nature as model, measure, and mentor, and using biological function as a starting point for innovation.",
+    "researchOrganizations": [
+      "Biomimicry Institute"
+    ],
+    "relatedApplicationIds": [
+      "APP-0001",
+      "APP-0002",
+      "APP-0003",
+      "APP-0004"
+    ],
+    "resources": [
+      {
+        "label": "Biomimicry: Innovation Inspired by Nature",
+        "type": "book"
+      },
+      {
+        "label": "Biomimicry Institute",
+        "url": "https://biomimicry.org/"
+      },
+      {
+        "label": "AskNature",
+        "url": "https://asknature.org/"
+      }
+    ],
+    "provenance": "Recovered from the saved Biomimicry Daily Lab learning sequence.",
+    "verificationStatus": "profile recovered; publication-level references still required"
+  },
+  {
+    "id": "RES-0002",
+    "name": "Dayna Baumeister",
+    "role": "Biomimicry educator; co-founder of Biomimicry 3.8",
+    "expertise": [
+      "biomimicry education",
+      "biological strategy discovery",
+      "function-based design"
+    ],
+    "profile": "Helped develop biomimicry as a teachable innovation practice, emphasizing biological research, collaboration between biologists and designers, and translation of natural strategies into design principles.",
+    "researchOrganizations": [
+      "Biomimicry 3.8"
+    ],
+    "relatedApplicationIds": [
+      "APP-0005",
+      "APP-0006",
+      "APP-0007"
+    ],
+    "resources": [
+      {
+        "label": "Biomimicry 3.8",
+        "type": "organization"
+      },
+      {
+        "label": "AskNature",
+        "url": "https://asknature.org/"
+      }
+    ],
+    "provenance": "Recovered from the saved Biomimicry Daily Lab learning sequence.",
+    "verificationStatus": "profile recovered; publication-level references still required"
+  },
+  {
+    "id": "RES-0003",
+    "name": "Michael Pawlyn",
+    "role": "Architect; founder of Exploration Architecture",
+    "expertise": [
+      "biomimetic architecture",
+      "passive climate design",
+      "resource efficiency",
+      "structural efficiency"
+    ],
+    "profile": "Applies biological strategies to the built environment, particularly structural efficiency, environmental regulation, and resource circulation. The recovered lesson highlights termite-mound ventilation as a model for investigating passive building comfort.",
+    "researchOrganizations": [
+      "Exploration Architecture"
+    ],
+    "relatedApplicationIds": [
+      "APP-0008",
+      "APP-0009",
+      "APP-0010",
+      "APP-0011"
+    ],
+    "resources": [
+      {
+        "label": "Biomimicry in Architecture",
+        "type": "book"
+      },
+      {
+        "label": "Exploration Architecture",
+        "type": "organization"
+      }
+    ],
+    "provenance": "Recovered from the saved Biomimicry Daily Lab learning sequence.",
+    "verificationStatus": "profile recovered; project performance claims require independent verification"
+  },
+  {
+    "id": "RES-0004",
+    "name": "Joanna Aizenberg",
+    "role": "Materials scientist at Harvard University",
+    "expertise": [
+      "bio-inspired materials",
+      "adaptive surfaces",
+      "self-assembly",
+      "surface science"
+    ],
+    "profile": "Researches how biological systems create sophisticated materials and functional surfaces. The recovered lesson emphasizes how micro- and nanoscale architecture, together with chemistry, influences wetting, adhesion, friction, optical behavior, and resistance to contamination.",
+    "researchOrganizations": [
+      "Harvard University",
+      "Wyss Institute (resource named in project lesson; affiliation details should be checked)"
+    ],
+    "relatedApplicationIds": [
+      "APP-0012",
+      "APP-0013",
+      "APP-0014",
+      "APP-0015"
+    ],
+    "resources": [
+      {
+        "label": "Harvard research profiles and Aizenberg laboratory publications",
+        "type": "research resource"
+      }
+    ],
+    "provenance": "Recovered from the saved Biomimicry Daily Lab learning sequence.",
+    "verificationStatus": "profile recovered; specific publications and current affiliations need confirmation"
+  },
+  {
+    "id": "RES-0005",
+    "name": "Angela Belcher",
+    "role": "Biological engineer and materials scientist at MIT",
+    "expertise": [
+      "biologically directed materials synthesis",
+      "materials discovery",
+      "molecular recognition",
+      "bio-enabled assembly"
+    ],
+    "profile": "Uses biological systems as tools for materials discovery and assembly. The recovered lesson describes engineered biological components organizing inorganic materials, with research directions relevant to energy, electronics, and biotechnology.",
+    "researchOrganizations": [
+      "Massachusetts Institute of Technology"
+    ],
+    "relatedApplicationIds": [
+      "APP-0016",
+      "APP-0017",
+      "APP-0018"
+    ],
+    "resources": [
+      {
+        "label": "MIT faculty and research-group publications on biologically directed materials synthesis",
+        "type": "research resource"
+      }
+    ],
+    "provenance": "Recovered from the saved Biomimicry Daily Lab learning sequence.",
+    "verificationStatus": "profile recovered; specific publications and application maturity need confirmation"
+  },
+  {
+    "id": "RES-0006",
+    "name": "Robert Full",
+    "role": "Comparative biomechanist at the University of California, Berkeley",
+    "expertise": [
+      "animal locomotion",
+      "comparative biomechanics",
+      "bio-inspired robotics",
+      "sensorimotor control"
+    ],
+    "profile": "Studies how animal bodies, sensory systems, and environments interact during movement. The recovered lesson describes research on insects and geckos as a source of principles for agile robots and locomotion across complex terrain.",
+    "researchOrganizations": [
+      "UC Berkeley Poly-PEDAL laboratory"
+    ],
+    "relatedApplicationIds": [
+      "APP-0019",
+      "APP-0020",
+      "APP-0021"
+    ],
+    "resources": [
+      {
+        "label": "UC Berkeley Poly-PEDAL laboratory research",
+        "type": "research resource"
+      }
+    ],
+    "provenance": "Recovered from the saved Biomimicry Daily Lab learning sequence.",
+    "verificationStatus": "profile recovered; individual studies should be linked"
+  },
+  {
+    "id": "RES-0007",
+    "name": "Donald Ingber",
+    "role": "Bioengineer; founding director of the Wyss Institute at Harvard",
+    "expertise": [
+      "mechanobiology",
+      "microfluidics",
+      "organ-on-a-chip",
+      "tissue engineering"
+    ],
+    "profile": "Connects cell biology and engineering. The recovered lesson describes microengineered devices that reproduce selected features of human tissues and organs for research and drug testing, including the importance of mechanical forces, geometry, and flow in cell behavior.",
+    "researchOrganizations": [
+      "Wyss Institute at Harvard University"
+    ],
+    "relatedApplicationIds": [
+      "APP-0022",
+      "APP-0023",
+      "APP-0024"
+    ],
+    "resources": [
+      {
+        "label": "Wyss Institute organ-on-a-chip research and publications on microphysiological systems",
+        "type": "research resource"
+      }
+    ],
+    "provenance": "Recovered from the saved Biomimicry Daily Lab learning sequence.",
+    "verificationStatus": "profile recovered; specific publications and model limitations should be checked"
+  }
+]
