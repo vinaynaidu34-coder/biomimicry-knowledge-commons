@@ -1,0 +1,146 @@
+[
+  {
+    "id": "BKC-0001",
+    "title": "Passive building ventilation",
+    "organism": "Macrotermes termites",
+    "scientificName": "Macrotermes spp.",
+    "domain": "Architecture & Built Environment",
+    "mechanism": "Termite mounds are complex porous structures with networks of channels and thermal mass. Their geometry and material properties interact with external temperature, wind, and internal heat to influence gas exchange and thermal conditions. The details vary by species and mound; they are not simply air-conditioned buildings.",
+    "application": "Building designers study mound ventilation and heat-transfer principles when developing passive ventilation, thermal buffering, and low-energy climate-control strategies.",
+    "impact": "Can inform designs that reduce mechanical cooling and ventilation demand when adapted to local climate, occupancy, and building codes.",
+    "summary": "How termite mound structure informs passive ventilation and climate-responsive buildings.",
+    "sources": [
+      {"label":"Turner, J. Scott (2001), On the mound of Macrotermes michaelseni", "url":"https://doi.org/10.1098/rstb.2001.1022"},
+      {"label":"AskNature — Termite mound ventilation", "url":"https://asknature.org/"}
+    ],
+    "keywords": ["termites","ventilation","architecture","thermal regulation","buildings","passive cooling"],
+    "status": "starter record",
+    "lastReviewed": "2026-12-04"
+  },
+  {
+    "id": "BKC-0002",
+    "title": "Water collection from fog",
+    "organism": "Namib Desert darkling beetles",
+    "scientificName": "Stenocara spp.",
+    "domain": "Water & Environmental Systems",
+    "mechanism": "Some Namib Desert beetles orient their bodies into fog-laden winds. Surface texture and wettability can help water droplets nucleate, grow, and run toward the mouth. Research has examined the role of alternating hydrophilic and hydrophobic regions, though the exact contribution of surface chemistry versus body geometry remains an active area of discussion.",
+    "application": "Engineers investigate patterned surfaces and mesh geometries for fog harvesting, passive water collection, and improved condensation systems.",
+    "impact": "May support decentralized water collection in fog-prone regions, subject to local yield, maintenance, water quality, and ecological assessment.",
+    "summary": "Surface patterning and body orientation offer ideas for passive fog harvesting.",
+    "sources": [
+      {"label":"Parker & Lawrence (2001), Water capture by a desert beetle", "url":"https://doi.org/10.1038/35066561"},
+      {"label":"AskNature — Namib Desert beetle fog collection", "url":"https://asknature.org/"}
+    ],
+    "keywords": ["beetle","fog","water","surface","materials","desert","condensation"],
+    "status": "starter record",
+    "lastReviewed": "2026-12-04"
+  },
+  {
+    "id": "BKC-0003",
+    "title": "High-adhesion dry attachment",
+    "organism": "Geckos",
+    "scientificName": "Gekkonidae",
+    "domain": "Materials & Manufacturing",
+    "mechanism": "Many geckos climb smooth surfaces using millions of microscopic setae on their toe pads. Fine branching structures create extensive intimate contact, enabling intermolecular forces to contribute to reversible adhesion. Attachment and release are controlled through contact geometry and movement.",
+    "application": "Synthetic fibrillar adhesives inspired by gecko toe pads are researched for reusable gripping, climbing robots, precision handling, and medical or industrial attachment systems.",
+    "impact": "Could reduce reliance on liquid glues or disposable fasteners in applications where clean, repeatable attachment is feasible.",
+    "summary": "Microscopic toe-pad structures enable reversible adhesion without wet glue.",
+    "sources": [
+      {"label":"Autumn et al. (2002), Evidence for van der Waals adhesion in gecko setae", "url":"https://doi.org/10.1126/nature.2002.405"},
+      {"label":"Geckskin research", "url":"https://geckskin.umass.edu/"}
+    ],
+    "keywords": ["gecko","adhesion","materials","robotics","microstructures","manufacturing"],
+    "status": "starter record",
+    "lastReviewed": "2026-12-04"
+  },
+  {
+    "id": "BKC-0004",
+    "title": "Drag reduction through riblet surfaces",
+    "organism": "Shark skin",
+    "scientificName": "Selachimorpha",
+    "domain": "Transportation & Fluid Dynamics",
+    "mechanism": "Shark skin is covered in microscopic tooth-like scales called dermal denticles. Their shape, arrangement, and flexibility influence flow near the skin. Engineered riblet surfaces can reduce skin-friction drag in some flow conditions, but performance depends on geometry, scale, and operating regime.",
+    "application": "Riblet-inspired films and surface textures have been investigated for aircraft, marine vessels, pipes, and other systems where fluid friction matters.",
+    "impact": "Potential energy savings are application-specific and require durability, fouling, and lifecycle assessment.",
+    "summary": "Shark-skin-inspired microtextures can influence friction in moving fluids.",
+    "sources": [
+      {"label":"Dean & Bhushan (2010), Shark-skin surfaces for fluid-drag reduction", "url":"https://doi.org/10.1016/j.physrep.2010.04.001"},
+      {"label":"AskNature — Shark skin", "url":"https://asknature.org/"}
+    ],
+    "keywords": ["shark","drag","fluid dynamics","transportation","surface texture","energy"],
+    "status": "starter record",
+    "lastReviewed": "2026-12-04"
+  },
+  {
+    "id": "BKC-0005",
+    "title": "Structural color without pigments",
+    "organism": "Morpho butterflies",
+    "scientificName": "Morpho spp.",
+    "domain": "Materials & Manufacturing",
+    "mechanism": "The brilliant blue appearance of many Morpho butterfly wings comes primarily from microscopic scale structures that selectively reflect and interfere with light, rather than from blue pigment alone. Structural color depends on nanoscale geometry and viewing or illumination conditions.",
+    "application": "Researchers explore structurally colored materials for low-pigment coloration, optical sensors, anti-counterfeiting features, and responsive surfaces.",
+    "impact": "Could enable durable color effects or optical functions with different material and processing requirements than conventional pigments.",
+    "summary": "Nanoscale wing structures create vivid color through interaction with light.",
+    "sources": [
+      {"label":"Kinoshita et al., Structural Colors in the Morpho Butterflies", "url":"https://doi.org/10.1007/978-4-431-54379-7"},
+      {"label":"AskNature — Morpho butterfly structural color", "url":"https://asknature.org/"}
+    ],
+    "keywords": ["butterfly","structural color","optics","nanostructures","materials","light"],
+    "status": "starter record",
+    "lastReviewed": "2026-12-04"
+  },
+  {
+    "id": "BKC-0006",
+    "title": "Self-cleaning surface effects",
+    "organism": "Lotus leaves",
+    "scientificName": "Nelumbo nucifera",
+    "domain": "Materials & Manufacturing",
+    "mechanism": "Lotus leaves combine microscale surface texture with nanoscale wax structures, producing strong water repellency. Droplets bead up and can roll across the surface, picking up some loose particles. This is commonly known as the lotus effect.",
+    "application": "The principle informs water-repellent coatings, facade materials, textiles, and surface treatments designed to reduce wetting and some forms of contamination.",
+    "impact": "Can reduce cleaning or maintenance needs in suitable environments, although coatings may wear and do not prevent every type of fouling.",
+    "summary": "Hierarchical leaf textures help water droplets roll away with loose dirt.",
+    "sources": [
+      {"label":"Barthlott & Neinhuis (1997), Purity of the sacred lotus", "url":"https://doi.org/10.1007/s004250050096"},
+      {"label":"AskNature — Lotus leaf self-cleaning", "url":"https://asknature.org/"}
+    ],
+    "keywords": ["lotus","self-cleaning","coatings","surface","water repellency","materials"],
+    "status": "starter record",
+    "lastReviewed": "2026-12-04"
+  },
+  {
+    "id": "BKC-0007",
+    "title": "Efficient light harvesting",
+    "organism": "Photosynthetic organisms",
+    "scientificName": "Plantae, algae and cyanobacteria",
+    "domain": "Energy & Power Systems",
+    "mechanism": "Photosynthetic systems use pigment-protein complexes to capture light and transfer excitation energy toward reaction centers, where photochemistry begins. Different organisms tune pigments, antenna sizes, and protective mechanisms to their light environments.",
+    "application": "Study of natural light-harvesting systems informs research into artificial photosynthesis, bio-inspired photovoltaics, photocatalysis, and solar-fuel production.",
+    "impact": "Could contribute to future solar-to-chemical energy technologies; practical systems still face challenges in efficiency, stability, cost, and scale.",
+    "summary": "Natural light-harvesting complexes inspire solar energy conversion research.",
+    "sources": [
+      {"label":"Blankenship, Molecular Mechanisms of Photosynthesis", "url":"https://doi.org/10.1002/9780470758472"},
+      {"label":"U.S. Department of Energy — Artificial Photosynthesis", "url":"https://www.energy.gov/eere/fuels/artificial-photosynthesis"}
+    ],
+    "keywords": ["photosynthesis","solar","energy","plants","algae","photovoltaics","artificial photosynthesis"],
+    "status": "starter record",
+    "lastReviewed": "2026-12-04"
+  },
+  {
+    "id": "BKC-0008",
+    "title": "Distributed sensing and swarm coordination",
+    "organism": "Ant colonies",
+    "scientificName": "Formicidae",
+    "domain": "Computing & Robotics",
+    "mechanism": "Ant colonies coordinate through local interactions, pheromone trails, environmental cues, and simple individual rules. Collective patterns such as route selection and task allocation can emerge without a central controller.",
+    "application": "Ant-colony optimization and related swarm-intelligence methods are used in research on routing, scheduling, logistics, distributed robotics, and adaptive networks.",
+    "impact": "Distributed approaches can improve resilience and adaptability in complex systems, though algorithm performance depends on problem structure and tuning.",
+    "summary": "Local signals and simple rules produce sophisticated collective behavior.",
+    "sources": [
+      {"label":"Dorigo & Stützle, Ant Colony Optimization", "url":"https://mitpress.mit.edu/9780262042192/ant-colony-optimization/"},
+      {"label":"Bonabeau, Dorigo & Theraulaz, Swarm Intelligence", "url":"https://global.oup.com/academic/product/swarm-intelligence-9780195131598"}
+    ],
+    "keywords": ["ants","swarm intelligence","optimization","robotics","computing","networks","logistics"],
+    "status": "starter record",
+    "lastReviewed": "2026-12-04"
+  }
+]
