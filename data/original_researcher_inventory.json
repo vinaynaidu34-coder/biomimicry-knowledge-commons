@@ -1,0 +1,424 @@
+{
+  "title": "Original expansive biomimicry researcher and creator inventory",
+  "recovered_from": "November 30, 2026 project conversation history",
+  "recovery_status": "Recovered original category structure and numbered entries",
+  "original_entry_count": 53,
+  "unique_names": 50,
+  "category_count": 9,
+  "notes": [
+    "Preserves the original numbered category placements, including repeated names where the original inventory listed a person in more than one category.",
+    "Repeated names are intentional: Angela Belcher appears in materials and chemistry/biotechnology; Joanna Aizenberg appears in materials and energy/water/environmental engineering; Michael Pawlyn appears in foundational pioneers and agriculture/ecosystems/regenerative design.",
+    "This is an inventory recovery, not a completed biographical or bibliographic database. Names and category placements are recovered; individual bios, project claims, publications, and source URLs must be researched and verified before being presented as evidence."
+  ],
+  "categories": [
+    {
+      "name": "Foundational pioneers",
+      "original_number_range": "1–8"
+    },
+    {
+      "name": "Materials, nanotechnology, and manufacturing",
+      "original_number_range": "9–15"
+    },
+    {
+      "name": "Robotics, biomechanics, and machines",
+      "original_number_range": "16–22"
+    },
+    {
+      "name": "Architecture, construction, and regenerative cities",
+      "original_number_range": "23–26"
+    },
+    {
+      "name": "Medicine and biomedical healthcare",
+      "original_number_range": "27–31"
+    },
+    {
+      "name": "Chemistry and biotechnology",
+      "original_number_range": "32–34"
+    },
+    {
+      "name": "Energy, water, and environmental engineering",
+      "original_number_range": "35–39"
+    },
+    {
+      "name": "Agriculture, ecosystems, and regenerative design",
+      "original_number_range": "40–45"
+    },
+    {
+      "name": "Additional technical innovators",
+      "original_number_range": "46–53"
+    }
+  ],
+  "entries": [
+    {
+      "original_number": 1,
+      "name": "Janine Benyus",
+      "original_category": "Foundational pioneers",
+      "record_type": "original_inventory_entry",
+      "profile_status": "name recovered; profile and source references not yet reconstructed"
+    },
+    {
+      "original_number": 2,
+      "name": "Dayna Baumeister",
+      "original_category": "Foundational pioneers",
+      "record_type": "original_inventory_entry",
+      "profile_status": "name recovered; profile and source references not yet reconstructed"
+    },
+    {
+      "original_number": 3,
+      "name": "Michael Pawlyn",
+      "original_category": "Foundational pioneers",
+      "record_type": "original_inventory_entry",
+      "profile_status": "name recovered; profile and source references not yet reconstructed"
+    },
+    {
+      "original_number": 4,
+      "name": "Neri Oxman",
+      "original_category": "Foundational pioneers",
+      "record_type": "original_inventory_entry",
+      "profile_status": "name recovered; profile and source references not yet reconstructed"
+    },
+    {
+      "original_number": 5,
+      "name": "Julian Vincent",
+      "original_category": "Foundational pioneers",
+      "record_type": "original_inventory_entry",
+      "profile_status": "name recovered; profile and source references not yet reconstructed"
+    },
+    {
+      "original_number": 6,
+      "name": "Thomas Speck",
+      "original_category": "Foundational pioneers",
+      "record_type": "original_inventory_entry",
+      "profile_status": "name recovered; profile and source references not yet reconstructed"
+    },
+    {
+      "original_number": 7,
+      "name": "Ille C. Gebeshuber",
+      "original_category": "Foundational pioneers",
+      "record_type": "original_inventory_entry",
+      "profile_status": "name recovered; profile and source references not yet reconstructed"
+    },
+    {
+      "original_number": 8,
+      "name": "Mark Dorfman",
+      "original_category": "Foundational pioneers",
+      "record_type": "original_inventory_entry",
+      "profile_status": "name recovered; profile and source references not yet reconstructed"
+    },
+    {
+      "original_number": 9,
+      "name": "Joanna Aizenberg",
+      "original_category": "Materials, nanotechnology, and manufacturing",
+      "record_type": "original_inventory_entry",
+      "profile_status": "name recovered; profile and source references not yet reconstructed"
+    },
+    {
+      "original_number": 10,
+      "name": "Angela Belcher",
+      "original_category": "Materials, nanotechnology, and manufacturing",
+      "record_type": "original_inventory_entry",
+      "profile_status": "name recovered; profile and source references not yet reconstructed"
+    },
+    {
+      "original_number": 11,
+      "name": "Bharat Bhushan",
+      "original_category": "Materials, nanotechnology, and manufacturing",
+      "record_type": "original_inventory_entry",
+      "profile_status": "name recovered; profile and source references not yet reconstructed"
+    },
+    {
+      "original_number": 12,
+      "name": "Stanislav Gorb",
+      "original_category": "Materials, nanotechnology, and manufacturing",
+      "record_type": "original_inventory_entry",
+      "profile_status": "name recovered; profile and source references not yet reconstructed"
+    },
+    {
+      "original_number": 13,
+      "name": "Jennifer Lewis",
+      "original_category": "Materials, nanotechnology, and manufacturing",
+      "record_type": "original_inventory_entry",
+      "profile_status": "name recovered; profile and source references not yet reconstructed"
+    },
+    {
+      "original_number": 14,
+      "name": "Amir Zadpoor",
+      "original_category": "Materials, nanotechnology, and manufacturing",
+      "record_type": "original_inventory_entry",
+      "profile_status": "name recovered; profile and source references not yet reconstructed"
+    },
+    {
+      "original_number": 15,
+      "name": "Mohammad J. Mirzaali",
+      "original_category": "Materials, nanotechnology, and manufacturing",
+      "record_type": "original_inventory_entry",
+      "profile_status": "name recovered; profile and source references not yet reconstructed"
+    },
+    {
+      "original_number": 16,
+      "name": "Robert Full",
+      "original_category": "Robotics, biomechanics, and machines",
+      "record_type": "original_inventory_entry",
+      "profile_status": "name recovered; profile and source references not yet reconstructed"
+    },
+    {
+      "original_number": 17,
+      "name": "Cecilia Laschi",
+      "original_category": "Robotics, biomechanics, and machines",
+      "record_type": "original_inventory_entry",
+      "profile_status": "name recovered; profile and source references not yet reconstructed"
+    },
+    {
+      "original_number": 18,
+      "name": "Fumiya Iida",
+      "original_category": "Robotics, biomechanics, and machines",
+      "record_type": "original_inventory_entry",
+      "profile_status": "name recovered; profile and source references not yet reconstructed"
+    },
+    {
+      "original_number": 19,
+      "name": "Mirko Kovač",
+      "original_category": "Robotics, biomechanics, and machines",
+      "record_type": "original_inventory_entry",
+      "profile_status": "name recovered; profile and source references not yet reconstructed"
+    },
+    {
+      "original_number": 20,
+      "name": "Li Wen",
+      "original_category": "Robotics, biomechanics, and machines",
+      "record_type": "original_inventory_entry",
+      "profile_status": "name recovered; profile and source references not yet reconstructed"
+    },
+    {
+      "original_number": 21,
+      "name": "Daniel M. Aukes",
+      "original_category": "Robotics, biomechanics, and machines",
+      "record_type": "original_inventory_entry",
+      "profile_status": "name recovered; profile and source references not yet reconstructed"
+    },
+    {
+      "original_number": 22,
+      "name": "Shuxiang Guo",
+      "original_category": "Robotics, biomechanics, and machines",
+      "record_type": "original_inventory_entry",
+      "profile_status": "name recovered; profile and source references not yet reconstructed"
+    },
+    {
+      "original_number": 23,
+      "name": "Mick Pearce",
+      "original_category": "Architecture, construction, and regenerative cities",
+      "record_type": "original_inventory_entry",
+      "profile_status": "name recovered; profile and source references not yet reconstructed"
+    },
+    {
+      "original_number": 24,
+      "name": "Achim Menges",
+      "original_category": "Architecture, construction, and regenerative cities",
+      "record_type": "original_inventory_entry",
+      "profile_status": "name recovered; profile and source references not yet reconstructed"
+    },
+    {
+      "original_number": 25,
+      "name": "Doris Sung",
+      "original_category": "Architecture, construction, and regenerative cities",
+      "record_type": "original_inventory_entry",
+      "profile_status": "name recovered; profile and source references not yet reconstructed"
+    },
+    {
+      "original_number": 26,
+      "name": "Rachel Armstrong",
+      "original_category": "Architecture, construction, and regenerative cities",
+      "record_type": "original_inventory_entry",
+      "profile_status": "name recovered; profile and source references not yet reconstructed"
+    },
+    {
+      "original_number": 27,
+      "name": "Donald Ingber",
+      "original_category": "Medicine and biomedical healthcare",
+      "record_type": "original_inventory_entry",
+      "profile_status": "name recovered; profile and source references not yet reconstructed"
+    },
+    {
+      "original_number": 28,
+      "name": "Conor Walsh",
+      "original_category": "Medicine and biomedical healthcare",
+      "record_type": "original_inventory_entry",
+      "profile_status": "name recovered; profile and source references not yet reconstructed"
+    },
+    {
+      "original_number": 29,
+      "name": "Paul Breedveld",
+      "original_category": "Medicine and biomedical healthcare",
+      "record_type": "original_inventory_entry",
+      "profile_status": "name recovered; profile and source references not yet reconstructed"
+    },
+    {
+      "original_number": 30,
+      "name": "Aimée Sakes",
+      "original_category": "Medicine and biomedical healthcare",
+      "record_type": "original_inventory_entry",
+      "profile_status": "name recovered; profile and source references not yet reconstructed"
+    },
+    {
+      "original_number": 31,
+      "name": "Chris Toumazou",
+      "original_category": "Medicine and biomedical healthcare",
+      "record_type": "original_inventory_entry",
+      "profile_status": "name recovered; profile and source references not yet reconstructed"
+    },
+    {
+      "original_number": 32,
+      "name": "John C. Warner",
+      "original_category": "Chemistry and biotechnology",
+      "record_type": "original_inventory_entry",
+      "profile_status": "name recovered; profile and source references not yet reconstructed"
+    },
+    {
+      "original_number": 33,
+      "name": "Amy Cannon",
+      "original_category": "Chemistry and biotechnology",
+      "record_type": "original_inventory_entry",
+      "profile_status": "name recovered; profile and source references not yet reconstructed"
+    },
+    {
+      "original_number": 34,
+      "name": "Angela Belcher",
+      "original_category": "Chemistry and biotechnology",
+      "record_type": "original_inventory_entry",
+      "profile_status": "name recovered; profile and source references not yet reconstructed"
+    },
+    {
+      "original_number": 35,
+      "name": "Hanna Breetz",
+      "original_category": "Energy, water, and environmental engineering",
+      "record_type": "original_inventory_entry",
+      "profile_status": "name recovered; profile and source references not yet reconstructed"
+    },
+    {
+      "original_number": 36,
+      "name": "Joanna Aizenberg",
+      "original_category": "Energy, water, and environmental engineering",
+      "record_type": "original_inventory_entry",
+      "profile_status": "name recovered; profile and source references not yet reconstructed"
+    },
+    {
+      "original_number": 37,
+      "name": "Michael Keidar",
+      "original_category": "Energy, water, and environmental engineering",
+      "record_type": "original_inventory_entry",
+      "profile_status": "name recovered; profile and source references not yet reconstructed"
+    },
+    {
+      "original_number": 38,
+      "name": "Elias Balaras",
+      "original_category": "Energy, water, and environmental engineering",
+      "record_type": "original_inventory_entry",
+      "profile_status": "name recovered; profile and source references not yet reconstructed"
+    },
+    {
+      "original_number": 39,
+      "name": "Lorena Barba",
+      "original_category": "Energy, water, and environmental engineering",
+      "record_type": "original_inventory_entry",
+      "profile_status": "name recovered; profile and source references not yet reconstructed"
+    },
+    {
+      "original_number": 40,
+      "name": "Gunter Pauli",
+      "original_category": "Agriculture, ecosystems, and regenerative design",
+      "record_type": "original_inventory_entry",
+      "profile_status": "name recovered; profile and source references not yet reconstructed"
+    },
+    {
+      "original_number": 41,
+      "name": "John Todd",
+      "original_category": "Agriculture, ecosystems, and regenerative design",
+      "record_type": "original_inventory_entry",
+      "profile_status": "name recovered; profile and source references not yet reconstructed"
+    },
+    {
+      "original_number": 42,
+      "name": "Bill Mollison",
+      "original_category": "Agriculture, ecosystems, and regenerative design",
+      "record_type": "original_inventory_entry",
+      "profile_status": "name recovered; profile and source references not yet reconstructed"
+    },
+    {
+      "original_number": 43,
+      "name": "David Holmgren",
+      "original_category": "Agriculture, ecosystems, and regenerative design",
+      "record_type": "original_inventory_entry",
+      "profile_status": "name recovered; profile and source references not yet reconstructed"
+    },
+    {
+      "original_number": 44,
+      "name": "Allan Savory",
+      "original_category": "Agriculture, ecosystems, and regenerative design",
+      "record_type": "original_inventory_entry",
+      "profile_status": "name recovered; profile and source references not yet reconstructed"
+    },
+    {
+      "original_number": 45,
+      "name": "Michael Pawlyn",
+      "original_category": "Agriculture, ecosystems, and regenerative design",
+      "record_type": "original_inventory_entry",
+      "profile_status": "name recovered; profile and source references not yet reconstructed"
+    },
+    {
+      "original_number": 46,
+      "name": "Katia Bertoldi",
+      "original_category": "Additional technical innovators",
+      "record_type": "original_inventory_entry",
+      "profile_status": "name recovered; profile and source references not yet reconstructed"
+    },
+    {
+      "original_number": 47,
+      "name": "Robert J. Wood",
+      "original_category": "Additional technical innovators",
+      "record_type": "original_inventory_entry",
+      "profile_status": "name recovered; profile and source references not yet reconstructed"
+    },
+    {
+      "original_number": 48,
+      "name": "Helmut Hauser",
+      "original_category": "Additional technical innovators",
+      "record_type": "original_inventory_entry",
+      "profile_status": "name recovered; profile and source references not yet reconstructed"
+    },
+    {
+      "original_number": 49,
+      "name": "Matteo Cianchetti",
+      "original_category": "Additional technical innovators",
+      "record_type": "original_inventory_entry",
+      "profile_status": "name recovered; profile and source references not yet reconstructed"
+    },
+    {
+      "original_number": 50,
+      "name": "Kaspar Althoefer",
+      "original_category": "Additional technical innovators",
+      "record_type": "original_inventory_entry",
+      "profile_status": "name recovered; profile and source references not yet reconstructed"
+    },
+    {
+      "original_number": 51,
+      "name": "Yifan Wang",
+      "original_category": "Additional technical innovators",
+      "record_type": "original_inventory_entry",
+      "profile_status": "name recovered; profile and source references not yet reconstructed"
+    },
+    {
+      "original_number": 52,
+      "name": "Zhenyu Li",
+      "original_category": "Additional technical innovators",
+      "record_type": "original_inventory_entry",
+      "profile_status": "name recovered; profile and source references not yet reconstructed"
+    },
+    {
+      "original_number": 53,
+      "name": "Dhruv Bhate",
+      "original_category": "Additional technical innovators",
+      "record_type": "original_inventory_entry",
+      "profile_status": "name recovered; profile and source references not yet reconstructed"
+    }
+  ]
+}
