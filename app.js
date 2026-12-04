@@ -1,4 +1,4 @@
-const state = { entries: [], query: "", category: "all", sort: "az" };
+const state = { entries: [], query: "", category: "all", sort: "az", researchers: null, researcherQuery: "", researcherCategory: "all" };
 const $ = (id) => document.getElementById(id);
 const normalize = (value) => String(value ?? "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
 
@@ -10,6 +10,7 @@ async function init() {
     state.entries = await response.json();
     populateCategories();
     render();
+    await initResearchers();
   } catch (error) {
     $("cards").innerHTML = '<p class="empty-state">The knowledge library could not be loaded. Please refresh the page or check the repository data file.</p>';
     console.error(error);
@@ -79,3 +80,56 @@ document.addEventListener("keydown", event => {
   if (event.key === "/" && !["INPUT","TEXTAREA","SELECT"].includes(document.activeElement.tagName)) { event.preventDefault(); $("search").focus(); }
 });
 init();
+async function initResearchers() {
+  try {
+    const response = await fetch("data/original_researcher_inventory.json");
+    if (!response.ok) throw new Error("Could not load the researcher inventory.");
+    state.researchers = await response.json();
+    state.researchers.categories.forEach(category => {
+      const option = document.createElement("option");
+      option.value = category.name;
+      option.textContent = category.name;
+      $("researcher-category").append(option);
+    });
+    renderResearchers();
+  } catch (error) {
+    $("researcher-cards").textContent = "The researcher inventory could not be loaded. Please refresh or check the repository data file.";
+    console.error(error);
+  }
+}
+function renderResearchers() {
+  if (!state.researchers) return;
+  const query = normalize(state.researcherQuery);
+  const matches = state.researchers.entries.filter(entry => {
+    const categoryMatch = state.researcherCategory === "all" || entry.original_category === state.researcherCategory;
+    return categoryMatch && normalize(entry.name + " " + entry.original_category).includes(query);
+  });
+  $("researcher-count").textContent = matches.length + " / " + state.researchers.original_entry_count + " ORIGINAL PLACEMENTS · " + state.researchers.unique_names + " UNIQUE PEOPLE";
+  $("researcher-empty").hidden = matches.length !== 0;
+  const container = $("researcher-cards");
+  container.replaceChildren();
+  let currentCategory = "";
+  matches.forEach(entry => {
+    if (entry.original_category !== currentCategory) {
+      currentCategory = entry.original_category;
+      const heading = document.createElement("h3");
+      heading.className = "researcher-category-heading";
+      heading.textContent = currentCategory;
+      container.append(heading);
+    }
+    const card = document.createElement("article");
+    card.className = "researcher-card";
+    const number = document.createElement("span");
+    number.className = "record-id";
+    number.textContent = "ORIGINAL #" + String(entry.original_number).padStart(2, "0");
+    const name = document.createElement("strong");
+    name.textContent = entry.name;
+    const status = document.createElement("span");
+    status.className = "researcher-status";
+    status.textContent = "Inventory entry · profile and source research pending";
+    card.append(number, name, status);
+    container.append(card);
+  });
+}
+$("researcher-search").addEventListener("input", event => { state.researcherQuery = event.target.value; renderResearchers(); });
+$("researcher-category").addEventListener("change", event => { state.researcherCategory = event.target.value; renderResearchers(); });
