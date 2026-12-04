@@ -28,3 +28,14 @@ Some are demonstrated research areas, while others were only proposed design pro
 ## Record counts
 - Recovered researcher profiles: 7
 - Normalized application / design-prompt records: 24
+
+
+## Original expansive researcher / creator inventory recovered
+The November 30, 2026 project history preserves the original category structure and all 53 numbered placements. The inventory is archived in `data/original_researcher_inventory.json`.
+
+- Original numbered placements: 53
+- Unique names: 50
+- Original categories: 9
+- Repeated placements preserved: Angela Belcher, Joanna Aizenberg, and Michael Pawlyn each appear in two categories.
+
+This is the original inventory, not a claim that all 50 unique people have complete verified profiles. The seven detailed profiles in `data/researchers.json` remain the only reconstructed biographies from the recovered learning artifact. Expand profiles and link projects/publications only after source-level research.
