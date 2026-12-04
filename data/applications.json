@@ -1,0 +1,572 @@
+[
+  {
+    "id": "APP-0001",
+    "title": "Function-first biomimetic innovation method",
+    "humanNeed": "Find design strategies for a defined human need",
+    "biologicalModel": "Biological systems selected by the function they perform",
+    "mechanism": "Define a function, discover organisms that perform it, abstract the mechanism, and translate it into a testable design principle.",
+    "applicationAreas": [
+      "product design",
+      "engineering",
+      "architecture",
+      "materials",
+      "water systems",
+      "robotics"
+    ],
+    "examples": [
+      "building cooling",
+      "surface attachment",
+      "water filtration",
+      "efficient movement"
+    ],
+    "researcherIds": [
+      "RES-0001"
+    ],
+    "status": "method/framework",
+    "evidenceNote": "A design methodology, not a single validated product."
+  },
+  {
+    "id": "APP-0002",
+    "title": "Passive building cooling and ventilation",
+    "humanNeed": "Maintain indoor comfort while reducing mechanical cooling and ventilation demand",
+    "biologicalModel": "Termite mounds and their species-specific ventilation and heat-transfer behavior",
+    "mechanism": "Study airflow paths, thermal mass, geometry, and heat exchange; adapt principles to local climate and occupancy.",
+    "applicationAreas": [
+      "architecture",
+      "building engineering",
+      "HVAC",
+      "climate-responsive design"
+    ],
+    "examples": [
+      "passive ventilation",
+      "thermal buffering",
+      "stack-effect ventilation",
+      "climate-responsive building layouts"
+    ],
+    "researcherIds": [
+      "RES-0001",
+      "RES-0003"
+    ],
+    "status": "design research and built-environment application",
+    "limitations": [
+      "Termite mounds differ by species and environment; no single universal ventilation blueprint.",
+      "Building performance depends on climate, occupancy, controls, codes, and measured energy use."
+    ],
+    "sourceLinks": [
+      {
+        "label": "Biomimicry in Architecture — Michael Pawlyn",
+        "type": "book"
+      }
+    ]
+  },
+  {
+    "id": "APP-0003",
+    "title": "Dry reversible surface attachment",
+    "humanNeed": "Attach and release surfaces without wet adhesives",
+    "biologicalModel": "Gecko toe pads",
+    "mechanism": "Microscopic setae and branching structures create intimate contact; intermolecular forces contribute to reversible adhesion.",
+    "applicationAreas": [
+      "robotics",
+      "precision handling",
+      "reusable fastening",
+      "materials engineering"
+    ],
+    "examples": [
+      "reusable dry adhesives",
+      "robotic gripping",
+      "climbing robots",
+      "industrial handling"
+    ],
+    "researcherIds": [
+      "RES-0001"
+    ],
+    "status": "research and engineering development",
+    "limitations": [
+      "Performance depends on surface roughness, contamination, loading, and contact mechanics."
+    ]
+  },
+  {
+    "id": "APP-0004",
+    "title": "Passive water filtration and collection concepts",
+    "humanNeed": "Collect or filter water with low energy input",
+    "biologicalModel": "Biological water capture and filtration strategies (specific organism not fixed in the recovered lesson)",
+    "mechanism": "Identify biological mechanisms for capturing, separating, or moving water and translate them into testable materials or devices.",
+    "applicationAreas": [
+      "water engineering",
+      "environmental systems",
+      "materials"
+    ],
+    "examples": [
+      "passive water collection",
+      "bio-inspired filtration"
+    ],
+    "researcherIds": [
+      "RES-0001"
+    ],
+    "status": "research direction; organism-specific records needed",
+    "limitations": [
+      "The recovered lesson mentions water filtration as a design function but does not identify a specific researcher, organism, or validated device."
+    ]
+  },
+  {
+    "id": "APP-0005",
+    "title": "Function-based biologizing of design questions",
+    "humanNeed": "Reframe conventional design briefs to reveal biological strategies",
+    "biologicalModel": "Organisms performing the required function, rather than organisms chosen for superficial resemblance",
+    "mechanism": "Translate a product or engineering problem into a biological function question, search for living strategies, and abstract the mechanism.",
+    "applicationAreas": [
+      "design research",
+      "product development",
+      "architecture",
+      "engineering education"
+    ],
+    "examples": [
+      "How can a roof protect against heat, rain, and damage?",
+      "How can a water bottle store, dispense, cool, or protect water while minimizing material?"
+    ],
+    "researcherIds": [
+      "RES-0002"
+    ],
+    "status": "method/framework"
+  },
+  {
+    "id": "APP-0006",
+    "title": "Building-envelope protection inspired by biological surfaces",
+    "humanNeed": "Protect roofs and building surfaces from heat, rain, and damage",
+    "biologicalModel": "Leaves, shells, and insect wings as candidate biological systems (the recovered lesson does not specify one model)",
+    "mechanism": "Search for biological surface functions and translate the underlying mechanisms into roof or envelope design concepts.",
+    "applicationAreas": [
+      "building envelopes",
+      "roofing",
+      "protective coatings",
+      "architecture"
+    ],
+    "examples": [
+      "water shedding",
+      "thermal protection",
+      "surface durability"
+    ],
+    "researcherIds": [
+      "RES-0002"
+    ],
+    "status": "design prompt / research direction",
+    "limitations": [
+      "The original lesson frames this as a biologized design question, not a demonstrated commercial solution."
+    ]
+  },
+  {
+    "id": "APP-0007",
+    "title": "Multi-function water bottle design",
+    "humanNeed": "Improve water storage and dispensing while managing cooling, contamination, and material use",
+    "biologicalModel": "To be selected by function during biological discovery",
+    "mechanism": "Decompose the product brief into biological functions such as storing, dispensing, cooling, preventing contamination, and minimizing material.",
+    "applicationAreas": [
+      "consumer products",
+      "packaging",
+      "materials",
+      "water storage"
+    ],
+    "examples": [
+      "low-material storage",
+      "passive cooling",
+      "contamination-resistant surfaces"
+    ],
+    "researcherIds": [
+      "RES-0002"
+    ],
+    "status": "design exercise / open research prompt"
+  },
+  {
+    "id": "APP-0008",
+    "title": "Passive climate regulation in buildings",
+    "humanNeed": "Reduce dependence on mechanical building systems",
+    "biologicalModel": "Termite mounds",
+    "mechanism": "Study mound airflow, heat transfer, geometry, and thermal behavior; model analogous airflow paths, thermal mass, shading, and stack effects in buildings.",
+    "applicationAreas": [
+      "architecture",
+      "HVAC",
+      "building physics",
+      "urban design"
+    ],
+    "examples": [
+      "passive ventilation",
+      "thermal mass",
+      "solar shading",
+      "stack-effect airflow"
+    ],
+    "researcherIds": [
+      "RES-0003"
+    ],
+    "status": "design application",
+    "limitations": [
+      "The recovered lesson cautions that mound behavior varies and should not be treated as a universal blueprint.",
+      "The Eastgate Centre in Harare is named as a case study; its actual energy performance must be checked independently."
+    ],
+    "sourceLinks": [
+      {
+        "label": "Michael Pawlyn, Biomimicry in Architecture",
+        "type": "book"
+      },
+      {
+        "label": "Exploration Architecture",
+        "type": "organization"
+      }
+    ]
+  },
+  {
+    "id": "APP-0009",
+    "title": "Climate-responsive airflow modeling",
+    "humanNeed": "Design building air paths that respond to local environmental conditions",
+    "biologicalModel": "Termite mound ventilation systems",
+    "mechanism": "Observe airflow and heat movement, simulate them in a building model, and test comfort and energy outcomes.",
+    "applicationAreas": [
+      "building simulation",
+      "passive ventilation",
+      "architectural engineering"
+    ],
+    "examples": [
+      "air inlet and exhaust placement",
+      "stack ventilation",
+      "airflow simulation"
+    ],
+    "researcherIds": [
+      "RES-0003"
+    ],
+    "status": "design and simulation workflow"
+  },
+  {
+    "id": "APP-0010",
+    "title": "Thermal mass and passive heat buffering",
+    "humanNeed": "Reduce indoor temperature swings",
+    "biologicalModel": "Thermal behavior of termite mound structures",
+    "mechanism": "Investigate how material mass and geometry interact with temperature variation, then test analogous buffering in building assemblies.",
+    "applicationAreas": [
+      "building materials",
+      "passive design",
+      "thermal engineering"
+    ],
+    "examples": [
+      "thermal buffering",
+      "material selection",
+      "building envelope design"
+    ],
+    "researcherIds": [
+      "RES-0003"
+    ],
+    "status": "design research"
+  },
+  {
+    "id": "APP-0011",
+    "title": "Eastgate Centre biomimetic architecture case study",
+    "humanNeed": "Provide building comfort with reduced reliance on conventional mechanical cooling",
+    "biologicalModel": "Termite mound ventilation as a design inspiration cited in the project lesson",
+    "mechanism": "Use the building as a case study for examining passive climate-control concepts and checking claims against measured building performance.",
+    "applicationAreas": [
+      "commercial architecture",
+      "building energy analysis",
+      "passive cooling"
+    ],
+    "examples": [
+      "Eastgate Centre, Harare"
+    ],
+    "researcherIds": [
+      "RES-0003"
+    ],
+    "status": "case study requiring source-level performance verification",
+    "limitations": [
+      "Do not assume commonly repeated energy-saving percentages are accurate without primary building-performance data."
+    ]
+  },
+  {
+    "id": "APP-0012",
+    "title": "Adaptive and bio-inspired functional surfaces",
+    "humanNeed": "Create surfaces with controlled wetting, adhesion, friction, optical response, or contamination resistance",
+    "biologicalModel": "Biological surfaces with micro- and nanoscale structures and specialized chemistry",
+    "mechanism": "Combine surface architecture and chemistry to tune macroscopic surface behavior.",
+    "applicationAreas": [
+      "materials science",
+      "coatings",
+      "surface engineering",
+      "manufacturing"
+    ],
+    "examples": [
+      "droplet control",
+      "anti-adhesion surfaces",
+      "low-friction surfaces",
+      "optical surfaces"
+    ],
+    "researcherIds": [
+      "RES-0004"
+    ],
+    "status": "research domain"
+  },
+  {
+    "id": "APP-0013",
+    "title": "Anti-fogging surface concepts",
+    "humanNeed": "Reduce fog formation or persistence on transparent surfaces",
+    "biologicalModel": "Biological surface wetting and water-management strategies",
+    "mechanism": "Engineer surface properties that influence droplet formation, spreading, or removal.",
+    "applicationAreas": [
+      "optics",
+      "eyewear",
+      "vehicle glazing",
+      "protective equipment"
+    ],
+    "examples": [
+      "fog-resistant glasses and transparent covers"
+    ],
+    "researcherIds": [
+      "RES-0004"
+    ],
+    "status": "application prompt / research direction",
+    "limitations": [
+      "The recovered lesson names fogging glasses as a problem prompt; it does not establish a specific Aizenberg product or commercial implementation."
+    ]
+  },
+  {
+    "id": "APP-0014",
+    "title": "Marine anti-biofouling surfaces",
+    "humanNeed": "Reduce unwanted biological attachment to submerged surfaces",
+    "biologicalModel": "Biological surface architectures and chemistries that influence attachment",
+    "mechanism": "Study and reproduce surface properties that discourage organism attachment without assuming one mechanism applies universally.",
+    "applicationAreas": [
+      "marine engineering",
+      "ship hulls",
+      "underwater sensors",
+      "coatings"
+    ],
+    "examples": [
+      "bio-inspired anti-fouling coatings"
+    ],
+    "researcherIds": [
+      "RES-0004"
+    ],
+    "status": "research direction",
+    "limitations": [
+      "The lesson identifies marine biofouling as a design challenge, not a proven solution."
+    ]
+  },
+  {
+    "id": "APP-0015",
+    "title": "Optical and solar-surface engineering",
+    "humanNeed": "Improve optical behavior or reduce contamination on exposed energy surfaces",
+    "biologicalModel": "Biological micro/nanostructures that alter optical response and surface wetting",
+    "mechanism": "Tune surface geometry and chemistry to control light interaction, droplets, or particle removal.",
+    "applicationAreas": [
+      "solar energy",
+      "optical materials",
+      "surface coatings"
+    ],
+    "examples": [
+      "optical response control",
+      "self-cleaning or easier-to-clean solar panels"
+    ],
+    "researcherIds": [
+      "RES-0004"
+    ],
+    "status": "research direction",
+    "limitations": [
+      "The recovered lesson names dirty solar panels as a challenge prompt; field durability and performance remain to be demonstrated."
+    ]
+  },
+  {
+    "id": "APP-0016",
+    "title": "Biologically directed inorganic materials assembly",
+    "humanNeed": "Organize inorganic materials into useful structures under controlled conditions",
+    "biologicalModel": "Engineered biological components and biological molecular-recognition processes",
+    "mechanism": "Use biological building blocks, binding interactions, or selection processes to guide material organization and growth.",
+    "applicationAreas": [
+      "materials science",
+      "nanotechnology",
+      "manufacturing",
+      "biotechnology"
+    ],
+    "examples": [
+      "bio-directed inorganic material assembly"
+    ],
+    "researcherIds": [
+      "RES-0005"
+    ],
+    "status": "research area"
+  },
+  {
+    "id": "APP-0017",
+    "title": "Bio-enabled battery electrode research",
+    "humanNeed": "Develop electrode materials with useful surface area, conductivity, stability, cost, and recyclability",
+    "biologicalModel": "Biologically directed materials assembly",
+    "mechanism": "Investigate whether engineered biological components can guide the organization of electrode-relevant materials.",
+    "applicationAreas": [
+      "energy storage",
+      "battery materials",
+      "electrochemistry"
+    ],
+    "examples": [
+      "battery electrode design prompt"
+    ],
+    "researcherIds": [
+      "RES-0005"
+    ],
+    "status": "research prompt; not evidence of a commercial battery",
+    "limitations": [
+      "The recovered lesson presents battery electrodes as an inventor challenge, not a demonstrated application."
+    ]
+  },
+  {
+    "id": "APP-0018",
+    "title": "Bio-directed materials for electronics and biotechnology",
+    "humanNeed": "Discover and assemble functional materials for electronic and biological systems",
+    "biologicalModel": "Engineered biological components that bind or organize selected inorganic materials",
+    "mechanism": "Exploit biological recognition and controlled assembly to guide material formation.",
+    "applicationAreas": [
+      "electronics",
+      "energy materials",
+      "biotechnology"
+    ],
+    "examples": [
+      "materials discovery",
+      "controlled inorganic assembly"
+    ],
+    "researcherIds": [
+      "RES-0005"
+    ],
+    "status": "research direction",
+    "limitations": [
+      "The source lesson identifies these as relevant research directions; individual devices and performance data need specific references."
+    ]
+  },
+  {
+    "id": "APP-0019",
+    "title": "Agile bio-inspired robot locomotion",
+    "humanNeed": "Move robots reliably across uneven or changing terrain",
+    "biologicalModel": "Insects, geckos, and other animals",
+    "mechanism": "Study coupled body mechanics, muscle-like actuation, sensing, feedback, and terrain interaction; translate the control and mechanical principles into robots.",
+    "applicationAreas": [
+      "robotics",
+      "field automation",
+      "search and rescue",
+      "exploration"
+    ],
+    "examples": [
+      "robots traversing gravel, grass, and narrow ledges"
+    ],
+    "researcherIds": [
+      "RES-0006"
+    ],
+    "status": "research and engineering development"
+  },
+  {
+    "id": "APP-0020",
+    "title": "Compliant structures and distributed sensing for robotics",
+    "humanNeed": "Improve stability and adaptability during locomotion",
+    "biologicalModel": "Animal locomotor systems",
+    "mechanism": "Combine compliant mechanical structures, distributed sensing, and rapid feedback rather than copying animal appearance alone.",
+    "applicationAreas": [
+      "robotics",
+      "control systems",
+      "mechatronics"
+    ],
+    "examples": [
+      "adaptive gait",
+      "terrain sensing",
+      "rapid feedback control"
+    ],
+    "researcherIds": [
+      "RES-0006"
+    ],
+    "status": "engineering design principles"
+  },
+  {
+    "id": "APP-0021",
+    "title": "Gecko- and insect-inspired surface interaction",
+    "humanNeed": "Enable robots to interact with complex surfaces and terrain",
+    "biologicalModel": "Gecko toe pads and insect locomotor systems",
+    "mechanism": "Study attachment, contact mechanics, gait, and stability as integrated locomotion problems.",
+    "applicationAreas": [
+      "climbing robots",
+      "robotic gripping",
+      "inspection robotics"
+    ],
+    "examples": [
+      "surface attachment",
+      "robotic climbing",
+      "locomotion on variable terrain"
+    ],
+    "researcherIds": [
+      "RES-0006"
+    ],
+    "status": "research direction",
+    "limitations": [
+      "The recovered lesson names geckos and insects as research subjects; specific device implementations require linked primary studies."
+    ]
+  },
+  {
+    "id": "APP-0022",
+    "title": "Organ-on-a-chip models",
+    "humanNeed": "Study selected human tissue or organ functions in controlled laboratory devices",
+    "biologicalModel": "Human tissue interfaces, cell behavior, and physiological mechanical cues",
+    "mechanism": "Use microfluidic devices containing living human cells to reproduce selected tissue interfaces, flows, geometry, and mechanical cues.",
+    "applicationAreas": [
+      "biomedical engineering",
+      "disease research",
+      "drug development",
+      "toxicology"
+    ],
+    "examples": [
+      "microphysiological systems",
+      "tissue-on-chip models"
+    ],
+    "researcherIds": [
+      "RES-0007"
+    ],
+    "status": "established research platform with model-specific limits",
+    "limitations": [
+      "These devices reproduce selected features, not an entire human organ.",
+      "They complement rather than universally replace animal studies or clinical testing."
+    ]
+  },
+  {
+    "id": "APP-0023",
+    "title": "Microfluidic tissue-interface modeling",
+    "humanNeed": "Measure how cells respond to flow, forces, geometry, and their physical environment",
+    "biologicalModel": "Dynamic mechanical and chemical environments within living tissues",
+    "mechanism": "Create controlled microfluidic environments that expose cells to selected physiological conditions.",
+    "applicationAreas": [
+      "mechanobiology",
+      "microfluidics",
+      "tissue engineering",
+      "biomedical research"
+    ],
+    "examples": [
+      "controlled flow",
+      "tissue interface models",
+      "cell response measurements"
+    ],
+    "researcherIds": [
+      "RES-0007"
+    ],
+    "status": "research and laboratory application"
+  },
+  {
+    "id": "APP-0024",
+    "title": "Organ-on-a-chip for drug testing and disease research",
+    "humanNeed": "Evaluate selected drug responses or disease mechanisms in human-cell-based models",
+    "biologicalModel": "Human tissue cell systems and selected organ-level interactions",
+    "mechanism": "Build a microengineered model for a defined tissue function, then measure cellular responses to disease conditions or candidate treatments.",
+    "applicationAreas": [
+      "pharmaceutical research",
+      "drug testing",
+      "disease modeling",
+      "toxicology"
+    ],
+    "examples": [
+      "human-cell-based drug response studies"
+    ],
+    "researcherIds": [
+      "RES-0007"
+    ],
+    "status": "research application",
+    "limitations": [
+      "Predictive value depends on the tissue model, cell source, endpoint, and validation against human outcomes."
+    ]
+  }
+]
